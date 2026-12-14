@@ -1,30 +1,33 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Wasib Ilyas
-===================================================================================================================================
+# Hi, I'm Wasib Ilyas 👋
 
-Software Engineer . Front-End Developer . React JS Developer
-------------------------------------------------------------
+**Senior Frontend Developer** (full-stack scope) at **Twaddan LLC**, and founder of **[Subpanel](https://subpanel.io)**. Based in the UAE, open to remote roles.
 
-A results-oriented professional with a dynamic background in software engineering and a dual degree in Computer Science and Electrical Engineering. I bring a wealth of experience, including expertise in CSS, HTML, JavaScript, React JS, Node JS, Express JS, MongoDB, and Python. My passion lies in crafting exceptional user experiences, and I have a strong understanding of server administration and networking protocols.
+I build production web products end to end: React and Next.js interfaces, the APIs behind them, and the cloud they run on. I care about fast, clear interfaces and about shipping features that measurably change how a business operates.
 
-* 🌍  I'm based in Dubai
-* 🖥️  See my portfolio at [Website](https://v2-wasibilyas.vercel.app/)
-* ✉️  You can contact me at [contact@wasibilyas.com](mailto:contact@wasibilyas.com)
-* 🧠  I'm learning [MERN Stack](https://www.mongodb.com/languages/mern-stack-tutorial#:~:text=The%20MERN%20stack%20is%20a,variants%20of%20the%20MEAN%20stack.) & [React.JS](https://react.dev/)
-* 🤝  I'm open to collaborating on MERN Stack Projects
-* 🖥️  See my [Resume](https://drive.google.com/file/d/1ZBAO4hxxkhIOqGKAyRUy2WtOBTZlKdAj/view?usp=sharing) 
+## What I work on
 
-### Skills
+- **Twaddan** — a UAE on-demand services platform. I build the web apps and dashboards for operations, support and logistics: real-time data, role-based access, ETA routing and cost optimisation on AWS.
+- **[Subpanel](https://subpanel.io)** — a subscription tracking product I designed, built and launched myself: frontend, backend, billing and deployment.
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" width="36" height="36" alt="NextJs" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" width="36" height="36" alt="Express" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
+## Tech I use
 
-### Socials
+![TypeScript](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,graphql,postgres,prisma,redis,kafka,docker,aws,python,git,figma&perline=9)
 
-<p align="left"> <a href="https://www.github.com/WasibIlyas786" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/wasib_ilyas" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/wasibilyas/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+**Frontend:** React 19, Next.js, TypeScript, Tailwind, Radix UI, TanStack Query and Table, Zod
+**Backend:** Node.js, Express, Prisma, GraphQL, gRPC, Socket.IO, Kafka, Redis
+**Cloud and tooling:** AWS (S3, EKS, Amplify, Location Service), Docker, Sentry, PostHog
 
-<b>My GitHub Stats</b>
+## Selected work
 
-<a href="http://www.github.com/WasibIlyas786"><img src="https://github-readme-stats.vercel.app/api?username=WasibIlyas786&show_icons=true&hide=prs,contribs&count_private=true&title_color=84cc16&text_color=000000&icon_color=000000&bg_color=ffffff&hide_border=true&show_icons=true" alt="WasibIlyas786's GitHub stats" /></a>
+| Project | What it is |
+|---|---|
+| [Subpanel](https://subpanel.io) | Subscription tracker, built and shipped solo (Next.js, TypeScript, Supabase, Paddle billing) |
+| [Portfolio](https://v2-wasibilyas.vercel.app/) | My personal site |
 
-<a href="https://github.com/WasibIlyas786" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WasibIlyas786&langs_count=10&title_color=84cc16&text_color=000000&icon_color=000000&bg_color=ffffff&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+Most of my recent work is in private repositories for clients and employers, so the public list is short.
+
+## Get in touch
+
+[![Website](https://img.shields.io/badge/Website-wasibilyas.com-0f172a?style=flat&logo=vercel&logoColor=white)](https://www.wasibilyas.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-wasibilyas-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wasibilyas/)
+[![Email](https://img.shields.io/badge/Email-contact@wasibilyas.com-ea4335?style=flat&logo=gmail&logoColor=white)](mailto:contact@wasibilyas.com)
