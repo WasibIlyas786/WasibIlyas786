@@ -17,6 +17,26 @@ I design, build and run web products end to end: typed React and Next.js fronten
 | 💳 | **[Subpanel](https://subpanel.io)**: subscription, card and invoice tracking for teams | Next.js 16 (App Router, React 19) · TypeScript · Tailwind v4 · Supabase Auth + Postgres · Paddle · Resend · Vercel | Live |
 | 🧑‍💻 | **[Personal website](https://v3-portfolio-website.vercel.app)** | Next.js · React Three Fiber · Framer Motion | Live |
 
+### Key features
+
+**Dawnly** (iPhone app)
+- Daily brief: a short, curated list of matching UAE and remote roles.
+- Explore and job detail pages.
+- Capture a role from a screenshot, pasted text or a link.
+- Tailor your resume and write a cover letter, with AI edits you review.
+- Interview preparation per role.
+- Application tracker with reply tracking.
+
+**Subpanel** (web)
+- Track subscriptions by employee, team or company, with a frozen exchange rate per entry.
+- Employee onboarding and offboarding workflows, with an email to finance.
+- Dashboard with spend KPIs, charts and upcoming renewals.
+- Cards, invoices and company settings (currency, VAT, finance emails).
+- Light and dark themes, SEO pages and billing through Paddle.
+
+**Personal website**
+- Animated 3D portfolio with Next.js, React Three Fiber and Framer Motion.
+
 ### Subpanel architecture
 
 ```mermaid
@@ -50,15 +70,24 @@ flowchart LR
 - **Principles:** never auto-apply, every AI edit is reviewed by the user, and job data comes only from public ATS feeds, remote feeds and licensed sources (no scraping of job boards that forbid it).
 - **Data:** three SQL migrations cover the core schema, AI and resume storage, and feedback, with RLS on every table.
 
-## Day job: Twaddan
+## Twaddan LLC
 
-I work on a UAE services platform, mostly on the web apps that operations, support and logistics teams use all day.
+**On-demand services platform in the UAE.** Customers place orders, service providers and drivers fulfil them, and operations and support teams run it all from internal tools. I work on the web side.
 
-- Next.js 16, React 19 and TypeScript dashboards with TanStack Query and Table, Radix UI, Zod validation and NextAuth role-based access.
-- Real-time features over Socket.IO, Kafka and Redis, with gRPC and GraphQL services behind them.
-- Messaging and call-centre integrations (WhatsApp Cloud API, 3CX) and document OCR.
-- Cost work on AWS: moved ETA routing from a paid maps API to a self-hosted OSRM service on EKS, with a Redis-controlled gradual rollout and automatic provider fallback.
-- Delivery on Docker and Kubernetes, with Sentry, PostHog and OpenObserve for monitoring.
+| | |
+|---|---|
+| **Role** | Senior Frontend Developer (full-stack scope), since 2026. Joined in 2024 as Technical Project Associate |
+| **Products** | Agent operations console, admin and support dashboards, order and service-provider tooling |
+| **Users** | Operations, support, logistics and call-centre teams |
+| **Stack** | Next.js 16, React 19, TypeScript, Tailwind v4, TanStack Query and Table, Radix UI, Zod, NextAuth |
+| **Backend I work with** | Node.js, Express, Prisma, GraphQL, gRPC, Socket.IO, Kafka, Redis |
+| **Cloud** | AWS (S3, EKS, Amplify, Location Service), Docker, Sentry, PostHog, OpenObserve |
+
+**Key features I built or worked on**
+- Order management: listings with tabs, segments and search, plus order detail with a status stepper, services, customer and provider.
+- Real-time updates and role-based access.
+- Integrations: WhatsApp Cloud API, 3CX call centre, and document OCR.
+- ETA routing: moved from a paid maps API to a self-hosted OSRM service on EKS, with a Redis-controlled rollout and automatic fallback.
 
 ## Tech
 
