@@ -27,12 +27,12 @@ I build production web products end to end: React and Next.js interfaces, the AP
 |---|---|
 | [Subpanel](https://subpanel.io) | Subscription tracker, built and shipped solo (Next.js, TypeScript, Supabase, Paddle billing) |
 | [Dawnly](https://dawnly.dev) | Daily job-brief app for the UAE and remote roles (Expo, Next.js, Supabase) |
-| [Portfolio](https://v2-wasibilyas.vercel.app/) | My personal site |
+| [Personal website](https://v3-portfolio-website.vercel.app) | My portfolio (Next.js, React Three Fiber, Framer Motion) |
 
 Most of my recent work is in private repositories for clients and employers, so the public list is short.
 
 ## Get in touch
 
-[![Website](https://img.shields.io/badge/Website-wasibilyas.com-0f172a?style=flat&logo=vercel&logoColor=white)](https://www.wasibilyas.com)
+[![Website](https://img.shields.io/badge/Website-Portfolio-0f172a?style=flat&logo=vercel&logoColor=white)](https://v3-portfolio-website.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-wasibilyas-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wasibilyas/)
 [![Email](https://img.shields.io/badge/Email-contact@wasibilyas.com-ea4335?style=flat&logo=gmail&logoColor=white)](mailto:contact@wasibilyas.com)
